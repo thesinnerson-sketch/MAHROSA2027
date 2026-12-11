@@ -1,0 +1,6 @@
+{
+  "name": "مدرسة المحروسة الثانوية المشتركة",
+  "description": "الموقع الرسمي وبوابة الطلاب والمعلمين وإدارة البيانات لمدرسة المحروسة الثانوية المشتركة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
